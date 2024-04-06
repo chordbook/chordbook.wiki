@@ -16,6 +16,6 @@ If you know of any missing, please add them.
 
 ## Native Apps
 
-*** iOS only
+### iOS only
 
 * [GuitarTab](https://apps.apple.com/us/app/guitartab-tabs-chords-pro/id951034640)
