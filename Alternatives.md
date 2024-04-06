@@ -4,6 +4,8 @@ If you know of any missing, please add them.
 
 ## Websites
 
+* [azchords](https://www.azchords.com)
+* [Chordie](https://www.chordie.com)
 * [ChordProject](https://chordproject.com/)
 * [e-chords](https://www.e-chords.com)
 * [Guitaretab](https://www.guitaretab.com)
