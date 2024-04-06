@@ -1,4 +1,6 @@
-This aims to be a comprehensive list of alternatives to ChordBook.app. If you know of any missing, please add them.
+This aims to be a comprehensive list of alternatives to ChordBook.app. These websites and apps either provide chord sheets and tabs, or provide a means for oganizing your own library.
+
+If you know of any missing, please add them.
 
 ## Websites
 
