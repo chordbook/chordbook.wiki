@@ -7,6 +7,7 @@ If you know of any missing, please add them.
 * [azchords](https://www.azchords.com)
 * [Chordie](https://www.chordie.com)
 * [ChordProject](https://chordproject.com/)
+* [Chords Easy](https://chordseasy.com/)
 * [ChordsWorld](https://chordsworld.com)
 * [e-chords](https://www.e-chords.com)
 * [Guitaretab](https://www.guitaretab.com)
