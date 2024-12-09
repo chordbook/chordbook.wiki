@@ -18,8 +18,9 @@ If you know of any missing, please add them.
 
 ## Native Apps
 
+* [GuitarTab](http://guitartabsandchords.com)
+
 ### iOS only
 
-* [GuitarTab](https://apps.apple.com/us/app/guitartab-tabs-chords-pro/id951034640)
 * [JustChords](https://www.justchords.app)
 * [OnSong](https://www.onsongapp.com)
